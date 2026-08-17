@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "plano-de-curr-culo-visual-msxrg9th",
+  "title": "Plano de currículo visual",
+  "version": "0.1.0",
+  "description": "Criar um currículo executivo em HTML, com aparência editorial e pronto para exportação em PDF, usando as referências visuais como direção de composição e o preset MiniMax como sistema visual ativo. O resultado deve comun",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
